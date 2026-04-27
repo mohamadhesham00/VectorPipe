@@ -1,0 +1,6 @@
+@VectorPipe_HostAddress = http://localhost:5245
+
+GET {{VectorPipe_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
